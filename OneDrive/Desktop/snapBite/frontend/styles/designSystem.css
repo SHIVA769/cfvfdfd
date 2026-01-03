@@ -1,0 +1,87 @@
+:root {
+    --genz-pink: #ff007f;
+    --genz-purple: #9d00ff;
+    --genz-cyan: #00f2ff;
+    --genz-lime: #ccff00;
+
+    --grad-primary: linear-gradient(135deg, var(--genz-pink), var(--genz-purple));
+    --grad-vibrant: linear-gradient(90deg, #ff007f, #00f2ff, #ccff00);
+    --grad-dark: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.9) 100%);
+
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-blur: blur(20px);
+}
+
+.genz-card {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.genz-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    border-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.text-gradient {
+    background: var(--grad-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+.btn-vibrant {
+    background: var(--grad-primary);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 99px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 10px 20px rgba(255, 0, 127, 0.3);
+    transition: all 0.2s;
+}
+
+.btn-vibrant:active {
+    transform: scale(0.95);
+    box-shadow: 0 5px 10px rgba(255, 0, 127, 0.3);
+}
+
+.neon-glow {
+    box-shadow: 0 0 15px var(--genz-pink);
+}
+
+.status-badge {
+    background: var(--genz-lime);
+    color: black;
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+/* Animations */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.animate-float {
+    animation: float 4s ease-in-out infinite;
+}

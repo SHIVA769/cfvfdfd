@@ -1,0 +1,39 @@
+/* Layout for ExploreMenu (sidebar) and FoodDisplay (main content) */
+.menu-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 5vw;
+}
+
+/* Sidebar section */
+.sidebar-menu {
+  flex: 0 0 250px;
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+/* Main content (food items) */
+.food-section {
+  flex: 1;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 900px) {
+  .menu-container {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .sidebar-menu {
+    width: 100%;
+    position: static;
+  }
+
+  .food-section {
+    width: 100%;
+  }
+}

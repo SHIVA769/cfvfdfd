@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* 🌤️ Background Gradient for a soft modern look */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4ff, #dff9fb, #fef6e4);
+  color: #333;
+}
+
+
+
+
+/* Links look clean and interactive */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+a:hover {
+  color: #0077ff;
+}
+
+/* Centered app container */
+.app {
+  width: 85%;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  animation: fadeIn 1s ease-in;
+}
+
+/* Smooth fade-in effect */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Optional utility classes for spacing */
+.section {
+  margin: 40px 0;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #6c63ff, #00c6ff);
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}

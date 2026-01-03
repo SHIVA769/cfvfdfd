@@ -1,0 +1,164 @@
+.navbar {
+  padding: 10px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* ✅ links & buttons */
+.navbar a,
+.navbar button {
+  text-decoration: none;
+  color: #49557e;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar button:hover {
+  color: tomato;
+}
+
+.navbar .active {
+  color: tomato;
+  border-bottom: 2px solid tomato;
+  padding-bottom: 2px;
+}
+
+.navbar .logo {
+  width: 70px;
+}
+
+/* ✅ main menu */
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 25px;
+}
+
+/* ✅ active & hover link styles */
+.navbar-menu a.active,
+.navbar-menu button.active {
+  color: tomato;
+  border-bottom: 2px solid tomato;
+  padding-bottom: 2px;
+}
+
+/* ✅ right section (buttons, icons, profile) */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navbar-right button {
+  background: transparent;
+  font-size: 16px;
+  color: #49557e;
+  border: 1px solid tomato;
+  padding: 10px 25px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navbar-right button:hover {
+  background-color: #fff4f2;
+}
+
+/* ✅ dropdown */
+.navbar-profile {
+  position: relative;
+}
+
+.nav-profile-dropdown {
+  position: absolute;
+  display: none;
+  right: 0;
+  z-index: 10;
+}
+
+.navbar-profile:hover .nav-profile-dropdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #fff2ef;
+  padding: 12px 25px;
+  border-radius: 6px;
+  border: 1px solid tomato;
+  list-style: none;
+}
+
+.nav-profile-dropdown img {
+  width: 20px;
+}
+
+.nav-profile-dropdown li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.nav-profile-dropdown li:hover {
+  color: tomato;
+}
+
+/* ✅ hamburger icon (hidden by default) */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  color: tomato;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+/* ✅ responsive adjustments */
+@media (max-width: 900px) {
+  .navbar .logo {
+    width: 60px;
+  }
+
+  .navbar-right button {
+    padding: 8px 18px;
+  }
+
+  .navbar-menu {
+    position: fixed;
+    top: 70px;
+    left: -100%;
+    width: 100%;
+    height: calc(100vh - 70px);
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    transition: 0.4s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    z-index: 99;
+  }
+
+  /* ✅ When menu is open */
+  .navbar-menu.active {
+    left: 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar-right {
+    gap: 15px;
+  }
+}

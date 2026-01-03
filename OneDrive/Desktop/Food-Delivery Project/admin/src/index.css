@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Outfit;
+  }
+
+  body{
+    min-height: 100vh;
+    /* background-color: #d3f9f9; */
+    /* background: linear-gradient(to right, #ff416c, #ff4b2b, #ff9a00); */
+    /* background: linear-gradient(135deg, #43e97b, #38f9d7); */
+    /* background: linear-gradient(to right, #2193b0, #6dd5ed); */
+    /* background: linear-gradient(135deg, #ffe9e9, #fff4e6); */
+    background: linear-gradient(135deg, #e3f2fd, #ffffff);
+
+
+
+
+
+  }
+
+  a{
+  text-decoration: none;
+  color: inherit;
+}
+
+hr{
+    border: none;
+    height: 1px;
+    background-color: #a9a9a9;
+}
+
+.app-content{
+  display: flex;
+}
+
+.flex-col{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cursor{
+  cursor: pointer;
+}
